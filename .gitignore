@@ -1,0 +1,23 @@
+# OS / tooling
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+.DS_Store
+
+# KiCad backup/autosave
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-backups/
+
+# Script temp area
+tmp/
+parts/*/tmp/
+
+# Archives pulled in for ingest
+*.zip
+*.7z
+*.rar

@@ -1,0 +1,30 @@
+{
+  "part_number": "LM555",
+  "friendly_name": "Timer, bipolar",
+  "manufacturer": "Texas Instruments",
+  "mpn": "LM555CN",
+  "lifecycle": "active",
+  "temperature_range": "-40C to 85C",
+  "voltage_range": "4.5V to 16V",
+  "datasheet_url": "https://www.ti.com/lit/ds/symlink/lm555.pdf",
+  "octopart_url": "",
+  "notes": "General purpose timer; replace variant_map entries with the orderable codes you keep on hand.",
+  "variant_map": [
+    {
+      "order_code": "LM555CN",
+      "package": "DIP-8",
+      "symbol_rel": "symbols/kicad/LM555.kicad_sym",
+      "footprint_rel": "footprints/kicad/LM555CN",
+      "model_rel": "models/fusion/LM555CN/LM555.step",
+      "datasheet_rel": "datasheets/LM555.pdf"
+    },
+    {
+      "order_code": "LM555CM",
+      "package": "SOIC-8",
+      "symbol_rel": "symbols/kicad/LM555.kicad_sym",
+      "footprint_rel": "footprints/kicad/LM555CM",
+      "model_rel": "models/fusion/LM555CM/LM555.step",
+      "datasheet_rel": "datasheets/LM555.pdf"
+    }
+  ]
+}
